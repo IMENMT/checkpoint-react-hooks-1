@@ -1,12 +1,17 @@
+import { Link } from "react-router-dom";
+
 function MovieCard({ movie }) {
   return (
-    <div
+    <Link
+      to={`/movie/${encodeURIComponent(movie.title)}`}
       style={{
         width: "250px",
         border: "1px solid #ddd",
         borderRadius: "10px",
         padding: "10px",
         textAlign: "center",
+        textDecoration: "none",
+        color: "inherit",
       }}
     >
       <img
@@ -24,7 +29,7 @@ function MovieCard({ movie }) {
       <p>{movie.description}</p>
 
       <h3>⭐ {movie.rating}</h3>
-    </div>
+    </Link>
   );
 }
 

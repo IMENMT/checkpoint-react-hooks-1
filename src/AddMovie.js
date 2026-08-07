@@ -6,6 +6,7 @@ function AddMovie({ addMovie }) {
     description: "",
     posterURL: "",
     rating: "",
+    trailerURL: "",
   });
 
   const handleChange = (e) => {
@@ -37,6 +38,7 @@ function AddMovie({ addMovie }) {
       description: "",
       posterURL: "",
       rating: "",
+      trailerURL: "",
     });
   };
 
@@ -77,6 +79,13 @@ function AddMovie({ addMovie }) {
             name="rating"
             placeholder="Rating"
             value={movie.rating}
+            onChange={handleChange}
+          />
+
+          <input
+            name="trailerURL"
+            placeholder="Trailer URL"
+            value={movie.trailerURL}
             onChange={handleChange}
           />
         </div>
